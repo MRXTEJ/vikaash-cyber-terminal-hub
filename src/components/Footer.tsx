@@ -6,7 +6,7 @@ const Footer = () => {
   const { theme } = useTheme();
   const navigate = useNavigate();
   const clickCountRef = useRef(0);
-  const clickTimerRef = useRef<NodeJS.Timeout | null>(null);
+  const clickTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const handleSecretClick = () => {
     clickCountRef.current += 1;
